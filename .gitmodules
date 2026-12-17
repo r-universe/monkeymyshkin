@@ -1,5 +1,9 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/monkeymyshkin/monkeymyshkin.r-universe.dev
 	branch = HEAD
+[submodule "uflusim"]
+	path = uflusim
+	url = https://github.com/MonkeyMyshkin/UFlu
+	branch = main
+	subdir = uflusim
